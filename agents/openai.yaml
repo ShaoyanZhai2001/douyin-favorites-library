@@ -1,0 +1,6 @@
+interface:
+  display_name: "Douyin 收藏整理"
+  short_description: "把抖音收藏变成摘要、分类和可搜索清单"
+  default_prompt: "Use $douyin-favorites-library to organize my Douyin favorites into a searchable local library."
+policy:
+  allow_implicit_invocation: true
