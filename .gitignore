@@ -1,0 +1,10 @@
+# Local account data and generated libraries
+/douyin-favorites-library-data/
+/data/
+/output/
+
+# Credentials and local runtime artifacts
+.env
+.env.*
+*.log
+*.tmp
